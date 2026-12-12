@@ -6,6 +6,10 @@
     **Laurent Hébert-Dufresne**, Antoine Allard, Joshua Garland, Elizabeth A. Hobson, and Luis Zaman  
     [npj Complexity (2024)](https://www.nature.com/articles/s44260-024-00004-0)
 
+*   Halthing the Spread of COVID-19 and Escaping the Madness of Crowds  
+    **Laurent Hébert-Dufresne**  
+    [SFI Press (2021)](https://www.sfipress.org/books/the-complex-alternative)
+
 *   Dossier Bifurcation (in French)  
     Co-edited by **Laurent Hébert-Dufresne** and Jean-Marc Fontan  
     [Magazine de l'ACFAS (2020)](https://www.acfas.ca/publications/magazine/enjeux-recherche/bifurcation)
