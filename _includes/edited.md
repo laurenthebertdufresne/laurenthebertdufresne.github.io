@@ -1,3 +1,7 @@
+*   COmplex Systems Modelling Notes (COSMO-Notes)  
+    **Laurent Hébert-Dufresne** et al.  
+    [Online textbook (ongoing)](https://cosmo-notes.github.io/) | [Zenodo](https://zenodo.org/records/23931977) 
+
 *   Group science: The open source study of higher-order networks with XGI  
     Nicholas W. Landry and **Laurent Hébert-Dufresne**  
     [SIAM News (2025)](https://www.siam.org/publications/siam-news/articles/group-science-the-open-source-study-of-higher-order-networks-with-xgi/)  
