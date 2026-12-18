@@ -38,10 +38,6 @@
     **Laurent Hébert-Dufresne**, Antoine Allard, Jean-Gabriel Young, William H. W. Thompson, and Guillaume St-Onge  
     [arXiv.org](https://arxiv.org/abs/2605.00791)   
 
-*   The impact of behavioral homophily and conformity on epidemic spreading in networks with large groups  
-    Olivier Ribordy, Clara Granell, Guillaume St-Onge, **Laurent Hébert-Dufresne**, Alex Arenas, and Antoine Allard  
-    [arXiv.org](https://arxiv.org/abs/2605.25875)   
-
 *   Artificial collectives of specialists and generalists excel at different tasks  
     John Meluso, **Laurent Hébert-Dufresne**, Christoph Riedl, and H. Oliver Gao  
     [arXiv.org](https://arxiv.org/abs/2606.20877)   
@@ -57,7 +53,3 @@
 *   Intermittency in wind-driven fires  
     **Laurent Hébert-Dufresne**, Aanjaneya Kumar, and S. Redner  
     [arXiv.org](https://arxiv.org/abs/2609.22541)   
-
-*   Fast-variable reduction to complex contagion unifies epidemic models  
-    **Laurent Hébert-Dufresne**, Péter L. Simon, and István Z. Kiss  
-    [arXiv.org](https://arxiv.org/abs/2610.05467)   

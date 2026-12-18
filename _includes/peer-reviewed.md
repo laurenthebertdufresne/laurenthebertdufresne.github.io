@@ -1,7 +1,12 @@
+*   The impact of behavioral homophily and conformity on epidemic spreading in networks with large groups  
+    Olivier Ribordy, Clara Granell, Guillaume St-Onge, **Laurent Hébert-Dufresne**, Alex Arenas, and Antoine Allard   
+    J. R. Soc. Interface (in press)     
+    [arXiv.org](https://arxiv.org/abs/2605.25875)   
+
 *   Centering human cognition in epidemiological models  
     B. Beckage, L. J Gross, A. Freedman, **L. Hébert-Dufresne**, S. Lenhart, C. Saad-Roy, and C. Sims   
-    Future Virology (in press)   
-    [EcoEvoRxiv](https://ecoevorxiv.org/repository/view/13023/)   
+    Future Virology 21:10 (2026)   
+    [Full text](https://www.tandfonline.com/doi/full/10.1080/17460794.2026.2743371) | [EcoEvoRxiv](https://ecoevorxiv.org/repository/view/13023/)   
 
 *   Tracking dynamics of superspreading through contacts, exposures, and transmissions in edge-based network epidemics  
     Ari S. Freedman, Bjarke F. Nielsen, Maximillian M. Nguyen, **Laurent Hébert-Dufresne** and Simon A. Levin  
